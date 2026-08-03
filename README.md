@@ -1,4 +1,4 @@
-# Microsoft Entra ID & Intune Endpoint Management Lab
+# Microsoft Entra ID & Microsoft Intune Endpoint Management Lab
 
 ![Project Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 ![Windows Client](https://img.shields.io/badge/Windows%2011-Pro-0078D4?logo=windows11&logoColor=white)
@@ -12,11 +12,21 @@
 
 ## Overview
 
-This project demonstrates the deployment and management of a cloud-native Windows 11 corporate endpoint using Microsoft Entra ID and Microsoft Intune.
+This project demonstrates the deployment and management of a cloud-managed Windows 11 corporate endpoint using Microsoft Entra ID and Microsoft Intune.
 
 The lab simulates a small organization that centrally manages employee identities, corporate devices, security configurations, compliance requirements, applications, Windows updates, and access policies through Microsoft cloud services.
 
 A Windows 11 virtual machine named `CLOUDCLIENT01` was created in Hyper-V, joined to Microsoft Entra ID, automatically enrolled in Microsoft Intune, and assigned to a simulated employee account.
+
+## Portfolio Integration
+
+This lab extends the infrastructure implemented in my previous portfolio projects.
+
+- Active Directory Home Lab → On-premises identity and Windows administration
+- Help Desk Ticketing Lab → IT support operations and incident management
+- Microsoft Entra ID & Intune Lab → Cloud identity, endpoint management, compliance, and security
+
+Together, these projects demonstrate both traditional Windows administration and modern cloud-based endpoint management.
 
 ## Objectives
 
@@ -209,25 +219,38 @@ Some policies did not immediately display their deployment results.
 - Regenerated the Intune deployment reports.
 - Verified the final device check-in status.
 
+## Validation
+
+The completed environment was validated by:
+
+- Successfully joining CLOUDCLIENT01 to Microsoft Entra ID.
+- Confirming automatic Microsoft Intune enrollment.
+- Verifying PowerShell device registration.
+- Confirming device compliance.
+- Validating Microsoft Defender policy deployment.
+- Verifying Company Portal installation.
+- Confirming successful Windows Update Ring deployment.
+- Evaluating Conditional Access in Report-only mode.
+- Reviewing deployment reports within Microsoft Intune.
+
 ## Skills Demonstrated
 
-- Microsoft Entra ID administration
-- Microsoft Intune administration
-- Microsoft 365 license management
-- User and security group administration
-- Role-based access control
-- Windows 11 Entra join
-- Automatic MDM enrollment
-- Endpoint compliance management
-- Microsoft Defender administration
-- Application deployment
-- Windows update management
-- Conditional Access evaluation
-- Multifactor authentication
-- PowerShell verification
-- Hyper-V virtualization
-- Policy troubleshooting
-- Technical documentation
+Microsoft Entra ID administration
+Microsoft Intune administration
+Microsoft 365 administration
+Windows endpoint management
+Windows 11 Entra Join
+Automatic MDM enrollment
+Endpoint compliance
+Microsoft Defender
+Conditional Access
+Application deployment
+Windows Update management
+Role-based access control
+PowerShell verification
+Hyper-V
+Troubleshooting
+Technical documentation
 
 ## Evidence
 
@@ -358,4 +381,5 @@ The complete implementation process is documented through 25 screenshots, includ
 
 **Carlos Cabrera**
 
-CompTIA A+ certified IT professional and Information Technology student focused on Help Desk, IT Support, Windows administration, networking, Microsoft 365, Microsoft Entra ID, and Microsoft Intune.
+CompTIA A+ Certified
+IT Support | Windows Administration | Microsoft 365 | Microsoft Entra ID | Microsoft Intune
